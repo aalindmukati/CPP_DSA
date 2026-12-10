@@ -18,7 +18,7 @@ int main(){
         space += 4;
         cout<<endl;
     }
-    space = 16;
+    space = 4 * (n - 1);
     for(i=0;i<n;i++){
         for(int j = 0; j <= i;j++){
             cout<<"X ";
@@ -33,3 +33,18 @@ int main(){
         cout<<endl;
     }
 }
+
+/*
+Output
+X X X X X X X X X X 
+X X X X     X X X X 
+X X X         X X X 
+X X             X X 
+X                 X 
+X                 X 
+X X             X X 
+X X X         X X X 
+X X X X     X X X X 
+X X X X X X X X X X 
+
+*/

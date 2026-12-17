@@ -20,9 +20,12 @@ int main(){
 
 /*
 Output
+
     x    
    xxx   
   xxxxx  
  xxxxxxx 
 xxxxxxxxx
+
 */
+
